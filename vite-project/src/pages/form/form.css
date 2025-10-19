@@ -1,0 +1,138 @@
+/* Form Container */
+.form-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f8f9fa; /* light background, clean look */
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  border: 1px solid #e0e0e0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.form-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 15px;
+  background: #e9ecef; /* light neutral background */
+  border-radius: 15px;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+  letter-spacing: 0.5px;
+}
+
+/* Form */
+.form-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.file-input {
+  padding: 14px 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  width: 100%;
+  max-width: 450px;
+  transition: all 0.3s ease;
+}
+
+.file-input:hover {
+  border-color: #007bff;
+  box-shadow: 0 5px 15px rgba(0,123,255,0.15);
+}
+
+/* Upload Button */
+.upload-btn {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 200px;
+}
+
+.upload-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(37,117,252,0.3);
+}
+
+/* PDF Preview Container */
+.pdf-preview-container {
+  position: relative;
+  margin-top: 30px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff4b5c;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  z-index: 10;
+}
+
+.close-btn:hover {
+  background-color: #d13c4b;
+  transform: scale(1.1);
+}
+
+/* PDF iframe */
+.pdf-iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .form-upload {
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+  }
+  .file-input {
+    flex: 1;
+  }
+  .upload-btn {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .form-title {
+    font-size: 22px;
+    padding: 10px;
+  }
+  .upload-btn {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+}

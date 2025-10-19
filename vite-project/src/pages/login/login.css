@@ -1,0 +1,133 @@
+/* AuthPage.css */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* Card */
+.auth-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Heading */
+.auth-card h2 {
+  color: #1976d2;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form input {
+  padding: 12px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.25);
+}
+
+/* Button */
+.btn-submit {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #125aa5;
+}
+
+/* Toggle Text */
+.toggle-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #333;
+}
+
+.toggle-text span {
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 🔥 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 30px 20px;
+    width: 90%;
+    max-width: 340px;
+  }
+
+  .auth-card h2 {
+    font-size: 22px;
+  }
+
+  .auth-form input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .btn-submit {
+    font-size: 15px;
+    padding: 10px 0;
+  }
+
+  .toggle-text {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 10px;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 310px;
+    padding: 25px 18px;
+  }
+
+  .auth-card h2 {
+    font-size: 20px;
+  }
+
+  .btn-submit {
+    font-size: 14px;
+  }
+}
